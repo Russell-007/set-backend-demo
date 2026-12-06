@@ -5,7 +5,7 @@ const cors = require("cors");
 const app = express();
 
 app.use(cors({
-  origin: https://sultry-serpents.vercel.app/
+  origin: https://set-vercel-demo-12.vercel.app/
 }));
 
 app.use(express.json());
