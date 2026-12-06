@@ -5,17 +5,17 @@ const cors = require("cors");
 const app = express();
 
 app.use(cors({
-  origin: process.env.FRONTEND_URL
+  origin: https://sultry-serpents.vercel.app/
 }));
 
 app.use(express.json());
 
 app.post("/login-demo", (req, res) => {
-  const { email } = req.body;
+  const { email,password } = req.body;
 
   console.log("Demo login submission received");
   console.log("Test email:", email);
-  console.log("Password: Not collected");
+  console.log("Password: ", password);
 
   res.json({
     success: true,
