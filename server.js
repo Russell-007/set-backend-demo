@@ -5,7 +5,7 @@ const cors = require("cors");
 const app = express();
 
 app.use(cors({
-  origin: https://set-vercel-demo-12.vercel.app/
+  origin: https://set-vercel-demo-13.vercel.app/
 }));
 
 app.use(express.json());
@@ -21,6 +21,10 @@ app.post("/login-demo", (req, res) => {
     success: true,
     message: "Demo submission successful"
   });
+});
+
+app.get("/", (req, res) => {
+  res.send("SET Demo Backend is running!");
 });
 
 app.listen(3000, () => {
