@@ -4,10 +4,6 @@ const cors = require("cors");
 
 const app = express();
 
-app.use(cors({
-  origin: "https://set-vercel-demo-14.vercel.app"
-}));
-
 app.use(express.json());
 
 app.get("/", (req, res) => {
